@@ -5,12 +5,13 @@
 🌐 **Portfolio:** [korawitjung.github.io](https://korawitjung.github.io/) · 💼 **LinkedIn:** [korawitjung](https://www.linkedin.com/in/korawitjung/)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KorawitJung/KorawitJung/output/maple.svg" width="100%" alt="ต้นเมเปิลสีเหลืองริมลำธาร ดอกสีแดงแต่ละดอกคือหนึ่ง contribution ของวันนี้" />
+  <img src="https://raw.githubusercontent.com/KorawitJung/Christmas_Time_GitHubProfile/output/christmas.svg" width="100%" alt="A pixel-art Christmas room" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KorawitJung/Christmas_Time_GitHubProfile/output/christmas.svg" width="100%" alt="A pixel-art Christmas room" />
+  <img src="https://raw.githubusercontent.com/KorawitJung/KorawitJung/output/maple.svg" width="100%" alt="ต้นเมเปิลสีเหลืองริมลำธาร ดอกสีแดงแต่ละดอกคือหนึ่ง contribution ของวันนี้" />
 </p>
+
 ## 🛠 Skills
 
 Python · SQL · R / Shiny · pandas · scikit-learn · Excel · fraud analytics · anomaly detection · IT general controls (ITGC) · compliance
