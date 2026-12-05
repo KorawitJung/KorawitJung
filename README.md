@@ -14,7 +14,8 @@
 
 ## 🛠 Skills
 
-Python · SQL · R / Shiny · pandas · scikit-learn · Excel · fraud analytics · anomaly detection · IT general controls (ITGC) · compliance
+Python · SQL · R · pandas · scikit-learn · Excel · fraud analytics · anomaly detection · IT general controls (ITGC) · compliance
+Google AI Professional Certificate 
 
 ## 📂 Featured projects
 
