@@ -1,7 +1,5 @@
 # Hi, I'm Korawit Jungbunjerdsak (KorawitJung) 👋
 
-**Ex-IT auditor turned data scientist** in Bangkok, Thailand. I work where audit thinking meets data: ITGC and compliance, fraud analytics, anomaly detection, and dashboards built from Thai public data.
-
 🌐 **Portfolio:** [korawitjung.github.io](https://korawitjung.github.io/) · 💼 **LinkedIn:** [korawitjung](https://www.linkedin.com/in/korawitjung/)
 
 <p align="center">
